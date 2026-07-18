@@ -1,0 +1,220 @@
+[
+  {
+    "category": "Suggested Products",
+    "items": [
+      { "name": "Sofa", "price": 59.99, "image": "./assets/sofa.jpg" },
+      { "name": "Monitor", "price": 89.99, "image": "./assets/monitor.jpg" },
+      { "name": "Mobile", "price": 99.99, "image": "./assets/mobile1.jpg" },
+      {
+        "name": "Jacket",
+        "price": 99.99,
+        "image": "./assets/clothing1.png"
+      },
+      { "name": "Watch", "price": 79.99, "image": "./assets/watch.jpg" }
+    ]
+  },
+  {
+    "category": "Electronics",
+    "items": [
+      { "name": "Mobile", "price": 99.99, "image": "./assets/mobile1.jpg" },
+      { "name": "Mouse", "price": 499.99, "image": "./assets/mouse.jpg" },
+      {
+        "name": "Headphones",
+        "price": 459.99,
+        "image": "./assets/headphones.jpg"
+      },
+      { "name": "Laptop", "price": 799.99, "image": "./assets/laptop.jpg" },
+      { "name": "Monitor", "price": 89.99, "image": "./assets/monitor.jpg" },
+      {
+        "name": "Headphones",
+        "price": 459.99,
+        "image": "./assets/headphones.jpg"
+      },
+      { "name": "Laptop", "price": 799.99, "image": "./assets/laptop.jpg" },
+      { "name": "Monitor", "price": 89.99, "image": "./assets/monitor.jpg" },
+      { "name": "Mouse", "price": 499.99, "image": "./assets/mouse.jpg" },
+      { "name": "Mobile", "price": 99.99, "image": "./assets/mobile1.jpg" }
+    ]
+  },
+  {
+    "category": "Fashion",
+    "items": [
+      {
+        "name": "T-Shirt",
+        "price": 19.99,
+        "image": "https://sp.yimg.com/ib/th?id=OPAC.m3wcKenuok09JA474C474&o=5&pid=21.1&w=160&h=105"
+      },
+      {
+        "name": "Jeans",
+        "price": 49.99,
+        "image": "https://tse4.mm.bing.net/th/id/OIP.-zGXqxl7pzZXqWJh9ZxlcQHaJy?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Sneakers",
+        "price": 79.99,
+        "image": "https://tse3.mm.bing.net/th/id/OIP.UkoKfV0FoEl7W3My6ESj6wHaHa?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Jacket",
+        "price": 99.99,
+        "image": "./assets/clothing1.png"
+      },
+      {
+        "name": "Sunglasses",
+        "price": 39.99,
+        "image": "https://sp.yimg.com/ib/th?id=OPAC.BuL011K12QMXaQ474C474&o=5&pid=21.1&w=160&h=105"
+      },
+      {
+        "name": "Hat",
+        "price": 29.99,
+        "image": "https://tse4.mm.bing.net/th/id/OIP.jb55iQIeg9u0kDsGv0s2PwHaF4?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Dress",
+        "price": 89.99,
+        "image": "https://tse4.mm.bing.net/th/id/OIP.vWqVMjQMHry1tD5UE3ufRwHaHa?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Wristwatch",
+        "price": 129.99,
+        "image": "https://tse3.mm.bing.net/th/id/OIP.-DcgcKYk4E2u_VSMeq6IvQHaEx?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Handbag",
+        "price": 69.99,
+        "image": "https://tse3.mm.bing.net/th/id/OIP.D2BL8oYtkkUXRStuuMI2-gHaHa?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Scarf",
+        "price": 19.99,
+        "image": "https://tse4.mm.bing.net/th/id/OIP.jNcOEFbZdI3llAzzeNz0UQHaHa?r=0&pid=Api&P=0&h=180"
+      }
+    ]
+  },
+  {
+    "category": "Home Furniture",
+    "items": [
+      { "name": "Sofa", "price": 59.99, "image": "./assets/sofa.jpg" },
+      { "name": "Dining Set", "price": 89.99, "image": "./assets/dining.jpg" },
+      {
+        "name": "Chair",
+        "price": 89.99,
+        "image": "https://sp.yimg.com/ib/th?id=OPAC.5W4r9JLMdqz%2blA474C474&o=5&pid=21.1&w=160&h=105"
+      },
+      {
+        "name": "Bed",
+        "price": 999.99,
+        "image": "https://sp.yimg.com/ib/th?id=OPAC.TXHgts9qBPw32Q474C474&o=5&pid=21.1&w=160&h=105"
+      },
+      {
+        "name": "Cupboard",
+        "price": 399.99,
+        "image": "https://sp.yimg.com/ib/th?id=OPAC.YOAjreb3bHKEAg474C474&o=5&pid=21.1&w=160&h=105"
+      },
+      {
+        "name": "Lamp",
+        "price": 59.99,
+        "image": "https://sp.yimg.com/ib/th?id=OPAC.31iC6lCEUk%2b%2fVQ474C474&o=5&pid=21.1&w=160&h=105"
+      },
+      {
+        "name": "Bookshelf",
+        "price": 149.99,
+        "image": "https://tse4.mm.bing.net/th/id/OIP.eBfsbIZrdmkVRb2ZCzUFIQHaHa?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Desk",
+        "price": 299.99,
+        "image": "https://sp.yimg.com/ib/th?id=OPAC.ywg2XNGhPIVK1g474C474&o=5&pid=21.1&w=160&h=105"
+      },
+      {
+        "name": "Wardrobe",
+        "price": 799.99,
+        "image": "https://tse4.mm.bing.net/th/id/OIP.sxiZ4yyezlYcWdzyVfd5ngHaHa?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Coffee Table",
+        "price": 199.99,
+        "image": "https://tse1.mm.bing.net/th/id/OIP.9_v4OCBthqkCcWNiuQ5jDwHaHa?r=0&pid=Api&P=0&h=180"
+      }
+    ]
+  },
+  {
+    "category": "Sports",
+    "items": [
+      { "name": "Football", "price": 29.99, "image": "https://tse1.mm.bing.net/th/id/OIP.dBpVAxio-gJhtqK5ciOrSgHaE7?r=0&pid=Api&P=0&h=180" },
+      { "name": "Basketball", "price": 24.99, "image": "https://tse2.mm.bing.net/th/id/OIP.IriE4KnPOgvkB1pEiiQ7RAHaE7?r=0&pid=Api&P=0&h=180" },
+      {
+        "name": "Tennis Racket",
+        "price": 79.99,
+        "image": "https://tse3.mm.bing.net/th/id/OIP.Qx5dtOsjtDPUqwTxalOhVAHaE8?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Cricket Bat",
+        "price": 49.99,
+        "image": "https://tse1.mm.bing.net/th/id/OIP.ehPiPWTdH_oDzSX9RtAi2QHaHa?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Badminton Set",
+        "price": 39.99,
+        "image": "https://tse1.mm.bing.net/th/id/OIP.EFFU74ivnqoe-lTBeBrcNAHaG7?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Yoga Mat",
+        "price": 19.99,
+        "image": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_600,h_600/global/055121/02/fnd/IND/fmt/png/Everyday-Printed-Yoga-Mat---5mm"
+      },
+      {
+        "name": "Dumbbells",
+        "price": 59.99,
+        "image": "https://tse2.mm.bing.net/th/id/OIP.h0UHOCv7QqBzN3eZY_s31AHaE7?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Treadmill",
+        "price": 899.99,
+        "image": "https://tse3.mm.bing.net/th/id/OIP.6AIcUqKjbahQ3Ceh5gl5SwHaHa?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Cycling Helmet",
+        "price": 39.99,
+        "image": "https://tse1.mm.bing.net/th/id/OIP.nx8FYxtn2UfNjJgj0RUlygHaHa?r=0&pid=Api&P=0&h=180"
+      },
+      {
+        "name": "Skipping Rope",
+        "price": 14.99,
+        "image": "https://tse1.mm.bing.net/th/id/OIP.HLpLt1EL-U_9nZsBr0xhZgHaHa?r=0&pid=Api&P=0&h=180"
+      }
+    ]
+  },
+  {
+    "category": "Personal Care",
+    "items": [
+      { "name": "Face Moisturizer", "price": 15.99, "image": "https://sp.yimg.com/ib/th?id=OPAC.%2ff0ngnU1bhnvGQ474C474&o=5&pid=21.1&w=160&h=105" },
+      { "name": "Shampoo", "price": 12.49, "image": "https://tse2.mm.bing.net/th/id/OIP.u0hrBlv2jOj7E3cfydCTvQHaHa?r=0&pid=Api&P=0&h=180" },
+      { "name": "Lipstick", "price": 9.99, "image": "https://tse4.mm.bing.net/th/id/OIP.Gfa8Tg4U3eEUSqSn7n0cqAHaHa?r=0&pid=Api&P=0&h=180" },
+      { "name": "Perfume", "price": 29.99, "image": "https://tse4.mm.bing.net/th/id/OIP.fn_IpI5SvjPHpftx_2UsfQHaF7?r=0&pid=Api&P=0&h=180" },
+      { "name": "Hair Dryer", "price": 39.99, "image": "https://tse2.mm.bing.net/th/id/OIP.qjmH2z3WGwp9dU9bmuzedQHaHa?r=0&pid=Api&P=0&h=180" },
+      { "name": "Makeup Brush Set", "price": 19.99, "image": "https://tse1.mm.bing.net/th/id/OIP.SZoWQ69pHZTlKRT9U3YergHaHa?r=0&pid=Api&P=0&h=180" },
+      { "name": "Face Mask", "price": 5.99, "image": "https://sp.yimg.com/ib/th?id=OPAC.ZcwZEQ5Am4M2nw474C474&o=5&pid=21.1&w=160&h=105" },
+      { "name": "Body Lotion", "price": 14.99, "image": "https://sp.yimg.com/ib/th?id=OPAC.No%2bgtRzL3MLCUA474C474&o=5&pid=21.1&w=160&h=105" },
+      { "name": "Sunscreen", "price": 18.99, "image": "https://sp.yimg.com/ib/th?id=OPAC.BuCgHpi%2fRNacZA474C474&o=5&pid=21.1&w=160&h=105" },
+      { "name": "Electric Shaver", "price": 49.99, "image": "https://tse3.mm.bing.net/th/id/OIP.AAwYOfM7gVJN-AvZGu_cCgHaHc?r=0&pid=Api&P=0&h=180" }
+    ]
+  },
+  {
+    "category": "Kitchen Appliances",
+    "items": [
+      { "name": "Microwave", "price": 149.99, "image": "https://tse3.mm.bing.net/th/id/OIP.iRWWHNaXjFkli1oNkMrwWgHaEi?r=0&pid=Api&P=0&h=180" },
+      { "name": "Blender", "price": 59.99, "image": "https://tse4.mm.bing.net/th/id/OIP.QaSulvWFl7k9kwPGbvl86QHaE7?r=0&pid=Api&P=0&h=180" },
+      { "name": "Coffee Maker", "price": 79.99, "image": "https://tse2.mm.bing.net/th/id/OIP.yM7YtGjJ6UWBNnVe7Qtj0QHaHc?r=0&pid=Api&P=0&h=180" },
+      { "name": "Toaster", "price": 34.99, "image": "https://sp.yimg.com/ib/th?id=OPAC.SsIDfXurbh283A474C474&o=5&pid=21.1&w=160&h=105" },
+      { "name": "Electric Kettle", "price": 29.99, "image": "https://tse1.mm.bing.net/th/id/OIP.PhNhhgx_chVDSsq_yjWj9wHaHX?r=0&pid=Api&P=0&h=180" },
+      { "name": "Rice Cooker", "price": 89.99, "image": "https://sp.yimg.com/ib/th?id=OPAC.yGTA2iRAVpRGJA474C474&o=5&pid=21.1&w=160&h=105" },
+      { "name": "Air Fryer", "price": 129.99, "image": "https://sp.yimg.com/ib/th?id=OPAC.y2N6YdKTOLRlCQ474C474&o=5&pid=21.1&w=160&h=105" },
+      { "name": "Dishwasher", "price": 499.99, "image": "https://tse2.mm.bing.net/th/id/OIP.lg-JqraBaQCjWslyyZuhBAHaHa?r=0&pid=Api&P=0&h=180" },
+      { "name": "Hand Mixer", "price": 39.99, "image": "https://sp.yimg.com/ib/th?id=OPAC.5pj5ZcW0rUF6wA474C474&o=5&pid=21.1&w=160&h=105" },
+      { "name": "Food Processor", "price": 149.99, "image": "https://sp.yimg.com/ib/th?id=OPAC.6oyPeKFzJ0Oqjg474C474&o=5&pid=21.1&w=160&h=105" }
+    ]
+  }
+  
+  
+]
